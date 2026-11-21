@@ -61,4 +61,4 @@ Made with [Godot Engine](https://godotengine.org) (MIT).
 
 ## License
 
-[MIT](LICENSE) (c) 2026 SP
+[MIT](LICENSE) (c) 2026 SnPStudio
