@@ -1,0 +1,213 @@
+[gd_scene format=3 uid="uid://72piw2iia51s"]
+
+[ext_resource type="Script" uid="uid://dngh2ehxj1km1" path="res://Scripts/Ui/Main.gd" id="1_r150o"]
+
+[node name="Main" type="Control" unique_id=1068892648]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r150o")
+metadata/_edit_group_ = true
+
+[node name="DifficultyDialog" type="ConfirmationDialog" parent="." unique_id=1253719464]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DifficultyDialog" unique_id=375891842]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="DifficulttyLable" type="Label" parent="DifficultyDialog/VBoxContainer" unique_id=1325751949]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="DifficultyDialog/VBoxContainer" unique_id=474541334]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="EasyButton" type="Button" parent="DifficultyDialog/VBoxContainer/HBoxContainer" unique_id=1631925538]
+custom_minimum_size = Vector2(110, 83)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+text = "Easy"
+
+[node name="MediumButton" type="Button" parent="DifficultyDialog/VBoxContainer/HBoxContainer" unique_id=48630086]
+custom_minimum_size = Vector2(110, 83)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+text = "Medium"
+
+[node name="HardButton" type="Button" parent="DifficultyDialog/VBoxContainer/HBoxContainer" unique_id=467873386]
+custom_minimum_size = Vector2(110, 83)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+text = "Hard"
+
+[node name="TimeSetDialog" type="ConfirmationDialog" parent="." unique_id=55944282]
+
+[node name="GridContainer" type="GridContainer" parent="TimeSetDialog" unique_id=511133285]
+offset_right = 144.0
+offset_bottom = 171.0
+columns = 2
+
+[node name="YLabel" type="Label" parent="TimeSetDialog/GridContainer" unique_id=769796246]
+layout_mode = 2
+text = "Year : "
+
+[node name="YearsBox" type="SpinBox" parent="TimeSetDialog/GridContainer" unique_id=423042361]
+layout_mode = 2
+
+[node name="MonthLabel" type="Label" parent="TimeSetDialog/GridContainer" unique_id=8311364]
+layout_mode = 2
+text = "Month"
+
+[node name="MonthsBox" type="SpinBox" parent="TimeSetDialog/GridContainer" unique_id=607389419]
+layout_mode = 2
+
+[node name="DLabel" type="Label" parent="TimeSetDialog/GridContainer" unique_id=2101880498]
+layout_mode = 2
+text = "Day"
+
+[node name="DaysBox" type="SpinBox" parent="TimeSetDialog/GridContainer" unique_id=1346310894]
+layout_mode = 2
+
+[node name="HLabel" type="Label" parent="TimeSetDialog/GridContainer" unique_id=1386911491]
+layout_mode = 2
+text = "Hour"
+
+[node name="HoursBox" type="SpinBox" parent="TimeSetDialog/GridContainer" unique_id=1411551073]
+layout_mode = 2
+
+[node name="MinutsLabel" type="Label" parent="TimeSetDialog/GridContainer" unique_id=1410517451]
+layout_mode = 2
+text = "Minuts"
+
+[node name="MinutsBox" type="SpinBox" parent="TimeSetDialog/GridContainer" unique_id=1059504027]
+layout_mode = 2
+
+[node name="AlertDialog" type="AcceptDialog" parent="." unique_id=282774402]
+
+[node name="AlertLabel" type="Label" parent="AlertDialog" unique_id=300510185]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="RightBg" type="TextureRect" parent="." unique_id=520228305]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+metadata/_edit_group_ = true
+
+[node name="Root" type="HBoxContainer" parent="RightBg" unique_id=626386162]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="RankPanel" type="PanelContainer" parent="RightBg/Root" unique_id=662598287]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+
+[node name="LeftBg" type="TextureRect" parent="RightBg/Root/RankPanel" unique_id=1972725661]
+texture_filter = 1
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MarginContainerLeft" type="MarginContainer" parent="RightBg/Root/RankPanel/LeftBg" unique_id=169102040]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 648.0
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RightBg/Root/RankPanel/LeftBg/MarginContainerLeft" unique_id=162854102]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SettingButton" type="Button" parent="RightBg/Root/RankPanel/LeftBg/MarginContainerLeft/VBoxContainer" unique_id=45182857]
+layout_mode = 2
+text = "Setting"
+
+[node name="RankIcon" type="TextureRect" parent="RightBg/Root/RankPanel/LeftBg/MarginContainerLeft/VBoxContainer" unique_id=2142837283]
+texture_filter = 1
+custom_minimum_size = Vector2(124, 124)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="RankName" type="Label" parent="RightBg/Root/RankPanel/LeftBg/MarginContainerLeft/VBoxContainer" unique_id=1835644059]
+layout_mode = 2
+text = "Rank 1"
+horizontal_alignment = 1
+
+[node name="RankProgressBar" type="ProgressBar" parent="RightBg/Root/RankPanel/LeftBg/MarginContainerLeft/VBoxContainer" unique_id=589211112]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+max_value = 1.0
+step = 0.001
+show_percentage = false
+
+[node name="XPLable" type="Label" parent="RightBg/Root/RankPanel/LeftBg/MarginContainerLeft/VBoxContainer" unique_id=1891251628]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="RightBg/Root" unique_id=739828435]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+metadata/_edit_group_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RightBg/Root/MarginContainer" unique_id=1213452786]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="RightBg/Root/MarginContainer/VBoxContainer" unique_id=735038953]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TaskList" type="VBoxContainer" parent="RightBg/Root/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1120797451]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CreateForm" type="VBoxContainer" parent="RightBg/Root/MarginContainer/VBoxContainer" unique_id=936700985]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="RightBg/Root/MarginContainer/VBoxContainer/CreateForm" unique_id=1603484671]
+layout_mode = 2
+
+[node name="TitleEdit" type="LineEdit" parent="RightBg/Root/MarginContainer/VBoxContainer/CreateForm/HBoxContainer" unique_id=1371451925]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Task name"
+
+[node name="CreateButton" type="Button" parent="RightBg/Root/MarginContainer/VBoxContainer/CreateForm/HBoxContainer" unique_id=1236387913]
+layout_mode = 2
+text = "Create"
+
+[node name="DescriptionText" type="TextEdit" parent="RightBg/Root/MarginContainer/VBoxContainer/CreateForm" unique_id=276036407]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+placeholder_text = "Description"
+
+[node name="TextChoiceDialog" type="ConfirmationDialog" parent="." unique_id=273167202]
+ok_button_text = "OK"

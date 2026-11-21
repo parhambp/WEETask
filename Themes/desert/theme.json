@@ -1,0 +1,22 @@
+{
+  "name": "Desert",
+  "colors": { "text": "e8e8ec" },
+  "slots": {
+	"button": { "normal": "Image/button_normal.png", "hover": "Image/button_hover.png", "margin": 12 },
+	"task_row": { "image": "Image/row.png", "margin": 12 },
+	"dialog": {
+	  "image": "Image/dialog.png",
+	  "crop": [10, 22, 245, 134],
+	  "scale": 3,
+	  "content": { "left": 20, "top": 33, "right": 20, "bottom": 30 }
+	}
+  },
+  "animations": [
+  { "type": "scene", "images": ["Image/night_1.png", "Image/night_2.png", "Image/night_3.png", "Image/night_4.png", "Image/night_5.png", "Image/night_6.png"], "fps": 5, "target": "left_panel" },
+  { "type": "scene", "images": ["Image/night_1.png", "Image/night_2.png", "Image/night_3.png", "Image/night_4.png", "Image/night_5.png", "Image/night_6.png"], "fps": 5, "target": "right_area" },
+  { "type": "dim", "color": "#0a0820", "alpha": 0.45, "target": "left_panel" },
+  { "type": "dim", "color": "#0a0820", "alpha": 0.45, "target": "right_area" },
+  { "type": "twinkle", "count": 25, "color": "#ffffff", "target": "right_area" }
+],
+  "strings": { "ok": "Yes", "duration": "Time", "create": "mweeeeekeeeeeeeeeeee!!!" }
+}

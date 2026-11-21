@@ -1,0 +1,20 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Export output and archives
+*.exe
+*.pck
+*.zip
+*.rar
+*.7z
+/build/
+/export/
+WEETask_build/
+
+# Editor / OS
+.vs/
+.vscode/
+*.tmp
+Thumbs.db
+.DS_Store

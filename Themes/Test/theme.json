@@ -1,0 +1,23 @@
+{
+  "name": "Test",
+  "colors": { "text": "e8e8ec" },
+  "slots": {
+	"left_panel": { "image": "Image/left.png" },
+	"right_area": { "image": "Image/rigth.png" },
+	"button": { "normal": "Image/button_normal.png", "hover": "Image/button_hover.png", "margin": 12 },
+	"task_row": { "image": "Image/row.png", "margin": 12 },
+	"dialog": {
+	  "image": "Image/dialog.png",
+	  "crop": [10, 22, 245, 134],
+	  "scale": 3,
+	  "content": { "left": 20, "top": 33, "right": 20, "bottom": 30 }
+	}
+  },
+"strings": { "ok": "Yes", "duration": "Time", "create": "mweeeeekeeeeeeeeeeee!!!" },
+"animations": [
+  {"type": "sprite", "image": "Image/fire.png", "frames": 6, "fps": 8, "anchor": [0.5, 0.8], "scale": 3, "target": "left_panel"},
+  {"type": "glow", "anchor": [0.5, 0.78], "radius": 160, "color": "#ff8a2b", "flicker": 0.25, "target": "left_panel"},
+  {"type": "embers", "anchor": [0.5, 0.78], "count": 20, "color": "#ffb347", "target": "left_panel"},
+  {"type": "twinkle", "count": 25, "color": "#ffffff", "target": "right_area"}
+]
+}
