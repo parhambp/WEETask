@@ -97,13 +97,13 @@ func _ready() -> void:
 	ThemeManager.ask_text_choice.connect(_on_ask_text_choice)
 	text_choice_dialog.confirmed.connect(func(): ThemeManager.set_text_choice(true))
 	text_choice_dialog.canceled.connect(func(): ThemeManager.set_text_choice(false))
-	_ensure_default_theme()
-	settings_ui.fill_theme_picker()
-	settings_ui.fill_lang_picker()
 	LangManager.language_changed.connect(_apply_texts)
 	settings_button.pressed.connect(func(): settings_ui.open())
 	_wrap_alert_dialog()
 	_build_rank_up_dialog()
+	_ensure_default_theme()
+	settings_ui.fill_theme_picker()
+	settings_ui.fill_lang_picker()
 	
 	
 	last_rank = RankManager.get_rank()
@@ -287,10 +287,13 @@ func _on_progress_alert(t: TaskDataSet, percent: int, remaining: int, total: int
 	alert_dialog.popup_centered(ThemeManager.dialog_size)
 	
 	
+const DEFAULT_THEME := "res://Themes/desert/"
+
 func _ensure_default_theme() -> void:
 	var themes: Array = ThemeManager.list_themes()
 	if themes.size() > 0 and ThemeManager.current_path == "":
-		ThemeManager.apply(themes[0], false)
+		var pick: String = DEFAULT_THEME if themes.has(DEFAULT_THEME) else themes[0]
+		ThemeManager.apply(pick, false)
 
 
 func _apply_theme() -> void:
@@ -298,6 +301,8 @@ func _apply_theme() -> void:
 	right_bg.texture = ThemeManager.right_tex
 	theme = ThemeManager.ui_theme
 	for d in [alert_dialog, text_choice_dialog, rank_up_dialog, duration_dialog, diff_dialog]:
+		if d == null:
+			continue
 		d.theme = ThemeManager.ui_theme
 		ThemeManager.make_dialog_transparent(d)
 	settings_ui.apply_theme()
@@ -652,6 +657,102 @@ func _setup_wave_bar() -> void:
 	rect.resized.connect(func(): _wave_mat.set_shader_parameter("size_px", rect.size))
 	rank_progress.value_changed.connect(func(v: float): _wave_mat.set_shader_parameter("value", v))
 	_bar_fill.changed.connect(func(): _wave_mat.set_shader_parameter("fill_color", _bar_fill.bg_color))
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 	
 	

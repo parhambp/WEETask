@@ -432,4 +432,3 @@ func _load_animations(base: String, list) -> Array:
 	
 	
 	
-	

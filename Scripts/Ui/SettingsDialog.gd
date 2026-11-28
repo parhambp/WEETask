@@ -29,10 +29,10 @@ const GUIDE_JSON := """{
   "name": "My Theme",
   "colors": { "text": "e8e8ec" },
   "slots": {
-    "left_panel": { "image": "Image/left.png" },
-    "right_area": { "image": "Image/right.png" },
-    "button": { "normal": "Image/btn.png", "hover": "Image/btn_hover.png", "margin": 12 },
-    "task_row": { "image": "Image/row.png", "margin": 12 }
+	"left_panel": { "image": "Image/left.png" },
+	"right_area": { "image": "Image/right.png" },
+	"button": { "normal": "Image/btn.png", "hover": "Image/btn_hover.png", "margin": 12 },
+	"task_row": { "image": "Image/row.png", "margin": 12 }
   }
 }"""
 var scale_label: Label
@@ -293,6 +293,8 @@ func _apply_changes() -> void:
 	if code != LangManager.lang:
 		LangManager.set_language(code)
 	var path: String = theme_paths[theme_picker.selected]
+	if path != ThemeManager.current_path:
+		ThemeManager.apply(path)
 	if (mode_picker.selected == 1) != SettingsManager.fullscreen:
 		SettingsManager.set_fullscreen(mode_picker.selected == 1)
 	var sc: float = SettingsManager.SCALES[scale_picker.selected]
@@ -372,6 +374,12 @@ func _on_data_confirmed() -> void:
 		else:
 			data_status.text = ThemeManager.t("restore_fail")
 	data_action = ""
+	
+	
+	
+	
+	
+	
 	
 	
 	
